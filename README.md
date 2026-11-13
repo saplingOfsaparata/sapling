@@ -55,7 +55,7 @@ ${\color{#818588}  ◖ minor ◗  𑁯ִଓ}$
 
 
  ${\color{#5A0502}     𓏲୨   Dms }$
- ${\color{#515A63} open,ּ .s4parata.  ໑  ׅ   ⋆}$
+ ${\color{#515A63} open,ּ sap4rata  ໑  ׅ   ⋆}$
 
 ${\color{#5A0502} ────୨ৎ────}$
 
