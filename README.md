@@ -21,7 +21,10 @@ ${\color{#540201} ── ⋆⋅𖤓⋅⋆ ──}$
 ${\color{#C4C1B8} ────୨ৎ────}$
 
 ${\color{#540201} ︵﹒⊹ ๑ ︵︵ ๑ ⊹﹒︵ }$
-${\color{#818588}𓈒⠀saps  𓏸 ⠀Cycho °⠀𓇼}$
+${\color{#818588}𓈒⠀saps  𓏸 ⠀Zenith/Cycho°⠀𓇼}$
+
+${\color{#818588} ୨୧ㅤִㅤׄ  }$
+
 
 ${\color{#818588} ୨୧ㅤִㅤׄ  }$
 ${\color{#0FAD36} A}$
@@ -33,9 +36,7 @@ ${\color{#E2F0D9} n}$
 ${\color{#A0A19C} t}$
 ${\color{#A0A19C} i}$
 ${\color{#3B3B3B} c}$
-
 ${\color{#818588} |}$
-
 ${\color{#D46A9A} G}$
 ${\color{#D46A9A} e}$
 ${\color{#EDE1EB} n}$
@@ -47,9 +48,7 @@ ${\color{#38193B} l}$
 ${\color{#5D469E} u}$
 ${\color{#5D469E} i}$
 ${\color{#5D469E} d}$
-
 ${\color{#818588} |}$
-
 ${\color{#F07611} A}$
 ${\color{#F4AC1A} r}$
 ${\color{#EECF99} o}$
