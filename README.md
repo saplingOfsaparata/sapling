@@ -24,9 +24,15 @@ ${\color{#540201} ︵﹒⊹ ๑ ︵︵ ๑ ⊹﹒︵ }$
 ${\color{#818588}𓈒⠀saps  𓏸 ⠀Cycho °⠀𓇼}$
 
 ${\color{#818588} ୨୧ㅤִㅤׄ  }$
-${\color{#D06488} P}$
-${\color{#F6D08F} a}$
-${\color{#779DC4} n}$
+${\color{#0FAD36} A}$
+${\color{#0FAD36} r}$
+${\color{#8DD268} o}$
+${\color{#8DD268} m}$
+${\color{#E2F0D9} a}$
+${\color{#E2F0D9} n}$
+${\color{#A0A19C} t}$
+${\color{#A0A19C} i}$
+${\color{#3B3B3B} c}$
 
 ${\color{#818588} |}$
 
